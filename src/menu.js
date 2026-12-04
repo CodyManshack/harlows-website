@@ -338,7 +338,7 @@ export default {
         },
         profile: { boozy: 2, bitter: 1, sweet: 3, citrus: 2, tart: 1 },
         seasonal: true,
-        hidden: true,
+        hidden: false,
         tags: ["fruity"],
       },
       {
